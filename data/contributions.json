@@ -1,15 +1,15 @@
 {
  "user": "matindaghighi99",
- "fetched_at": "2026-12-19T11:59:27+00:00",
- "total": 584,
+ "fetched_at": "2026-12-20T12:09:11+00:00",
+ "total": 585,
  "stats": {
-  "current_streak": 4,
+  "current_streak": 5,
   "longest_streak": 56,
   "best_day": {
    "date": "2026-08-05",
    "count": 48
   },
-  "active_days": 123,
+  "active_days": 124,
   "monthly": {
    "2025-12": 0,
    "2026-01": 3,
@@ -23,45 +23,10 @@
    "2026-09": 108,
    "2026-10": 105,
    "2026-11": 120,
-   "2026-12": 20
+   "2026-12": 21
   }
  },
  "days": [
-  {
-   "date": "2025-12-14",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-15",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-16",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-17",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-18",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-19",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-20",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-21",
    "count": 0,
@@ -1879,6 +1844,11 @@
   },
   {
    "date": "2026-12-19",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-20",
    "count": 0,
    "level": 0
   }
